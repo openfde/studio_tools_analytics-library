@@ -15,7 +15,7 @@ iml_module(
     # do not sort: must match IML order
     deps = [
         "@intellij//:intellij-sdk",
-        "@intellij//:com.intellij.java",
+        "//prebuilts/studio/intellij-sdk:com.intellij.java",
         "//tools/adt/idea/.idea/libraries:junit4[test]",
         "//tools/base/annotations:studio.android.sdktools.android-annotations[test]",
         "//tools/adt/idea/.idea/libraries:truth[test]",
